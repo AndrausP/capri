@@ -1,0 +1,40 @@
+{
+  "name": "capri",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "tsc && vite build",
+    "start": "node --disable-warning=ExperimentalWarning servidor/index.ts",
+    "chave": "node --disable-warning=ExperimentalWarning servidor/chave.ts",
+    "convite": "node --disable-warning=ExperimentalWarning servidor/convite.ts",
+    "restaurar": "node --disable-warning=ExperimentalWarning servidor/restaurar.ts",
+    "demo": "node --disable-warning=ExperimentalWarning testes/demo.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test \"testes/*.test.ts\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@hono/node-server": "^2.2.0",
+    "@simplewebauthn/server": "^14.2.1",
+    "hono": "^5.0.6",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@simplewebauthn/browser": "^14.2.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/web-push": "^3.6.4",
+    "@vitejs/plugin-react": "^6.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

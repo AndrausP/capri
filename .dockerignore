@@ -1,0 +1,12 @@
+.git
+.env
+*.env
+*.db
+*.db-*
+node_modules
+dist
+testes
+anterior-python
+.venv
+README.md
+atalho
